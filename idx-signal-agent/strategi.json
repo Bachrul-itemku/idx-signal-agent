@@ -54,14 +54,14 @@
           "ihsg_r5>0"
         ],
         "stat": {
-          "n_pilih": 91,
-          "wr_pilih": 0.7473,
-          "ex_pilih": 0.7562,
-          "n_baru": 18,
-          "wr_baru": 0.8333,
-          "ex_baru": 1.2061,
-          "cakupan": 0.1612,
-          "skor": 71.5347
+          "n_pilih": 90,
+          "wr_pilih": 0.7444,
+          "ex_pilih": 0.6579,
+          "n_baru": 21,
+          "wr_baru": 0.8571,
+          "ex_baru": 1.1292,
+          "cakupan": 0.1631,
+          "skor": 72.0249
         }
       },
       {
@@ -74,14 +74,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 158,
-          "wr_pilih": 0.7405,
-          "ex_pilih": 1.0982,
+          "n_pilih": 156,
+          "wr_pilih": 0.7372,
+          "ex_pilih": 1.0532,
           "n_baru": 18,
           "wr_baru": 0.7778,
           "ex_baru": 1.366,
-          "cakupan": 0.2485,
-          "skor": 72.0951
+          "cakupan": 0.2466,
+          "skor": 71.8997
         }
       },
       {
@@ -93,14 +93,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 272,
-          "wr_pilih": 0.6949,
-          "ex_pilih": 0.7436,
-          "n_baru": 74,
-          "wr_baru": 0.6486,
-          "ex_baru": 0.5943,
-          "cakupan": 0.4078,
-          "skor": 68.3051
+          "n_pilih": 277,
+          "wr_pilih": 0.6823,
+          "ex_pilih": 0.699,
+          "n_baru": 78,
+          "wr_baru": 0.6923,
+          "ex_baru": 0.5901,
+          "cakupan": 0.4117,
+          "skor": 69.1282
         }
       }
     ],
@@ -137,19 +137,19 @@
           "turun>6"
         ],
         "stat": {
-          "n_pilih": 338,
-          "wr_pilih": 0.6598,
-          "ex_pilih": 3.9868,
+          "n_pilih": 337,
+          "wr_pilih": 0.6588,
+          "ex_pilih": 3.9928,
           "n_baru": 63,
           "wr_baru": 0.6825,
           "ex_baru": 3.5936,
-          "cakupan": 0.1206,
-          "skor": 77.9605
+          "cakupan": 0.1187,
+          "skor": 77.9018
         }
       }
     ]
   },
-  "riset_terakhir": "2026-11-28",
+  "riset_terakhir": "2026-12-05",
   "SWING_TP": {
     "MA_GC": 1.0,
     "HBO_VOL": 1.0,
