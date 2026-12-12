@@ -54,14 +54,14 @@
           "ihsg_r5>0"
         ],
         "stat": {
-          "n_pilih": 90,
-          "wr_pilih": 0.7444,
-          "ex_pilih": 0.6579,
-          "n_baru": 21,
-          "wr_baru": 0.8571,
-          "ex_baru": 1.1292,
+          "n_pilih": 92,
+          "wr_pilih": 0.75,
+          "ex_pilih": 0.6664,
+          "n_baru": 19,
+          "wr_baru": 0.8421,
+          "ex_baru": 1.1376,
           "cakupan": 0.1631,
-          "skor": 72.0249
+          "skor": 71.7057
         }
       },
       {
@@ -74,14 +74,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 156,
-          "wr_pilih": 0.7372,
-          "ex_pilih": 1.0532,
-          "n_baru": 18,
-          "wr_baru": 0.7778,
-          "ex_baru": 1.366,
-          "cakupan": 0.2466,
-          "skor": 71.8997
+          "n_pilih": 157,
+          "wr_pilih": 0.7389,
+          "ex_pilih": 1.1105,
+          "n_baru": 17,
+          "wr_baru": 0.7647,
+          "ex_baru": 1.2123,
+          "cakupan": 0.2447,
+          "skor": 71.057
         }
       },
       {
@@ -93,14 +93,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 277,
-          "wr_pilih": 0.6823,
-          "ex_pilih": 0.699,
-          "n_baru": 78,
-          "wr_baru": 0.6923,
-          "ex_baru": 0.5901,
-          "cakupan": 0.4117,
-          "skor": 69.1282
+          "n_pilih": 286,
+          "wr_pilih": 0.6783,
+          "ex_pilih": 0.7118,
+          "n_baru": 67,
+          "wr_baru": 0.7164,
+          "ex_baru": 0.6522,
+          "cakupan": 0.4058,
+          "skor": 69.7375
         }
       }
     ],
@@ -137,19 +137,19 @@
           "turun>6"
         ],
         "stat": {
-          "n_pilih": 337,
-          "wr_pilih": 0.6588,
-          "ex_pilih": 3.9928,
-          "n_baru": 63,
-          "wr_baru": 0.6825,
-          "ex_baru": 3.5936,
-          "cakupan": 0.1187,
-          "skor": 77.9018
+          "n_pilih": 336,
+          "wr_pilih": 0.6577,
+          "ex_pilih": 3.9878,
+          "n_baru": 68,
+          "wr_baru": 0.6765,
+          "ex_baru": 3.3575,
+          "cakupan": 0.1206,
+          "skor": 76.9692
         }
       }
     ]
   },
-  "riset_terakhir": "2026-12-05",
+  "riset_terakhir": "2026-12-12",
   "SWING_TP": {
     "MA_GC": 1.0,
     "HBO_VOL": 1.0,
