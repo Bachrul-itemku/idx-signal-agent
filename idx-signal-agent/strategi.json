@@ -54,14 +54,14 @@
           "ihsg_r5>0"
         ],
         "stat": {
-          "n_pilih": 92,
-          "wr_pilih": 0.75,
-          "ex_pilih": 0.6664,
-          "n_baru": 19,
-          "wr_baru": 0.8421,
-          "ex_baru": 1.1376,
-          "cakupan": 0.1631,
-          "skor": 71.7057
+          "n_pilih": 96,
+          "wr_pilih": 0.7292,
+          "ex_pilih": 0.5924,
+          "n_baru": 14,
+          "wr_baru": 1.0,
+          "ex_baru": 1.7011,
+          "cakupan": 0.1612,
+          "skor": 72.4856
         }
       },
       {
@@ -74,14 +74,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 157,
-          "wr_pilih": 0.7389,
-          "ex_pilih": 1.1105,
-          "n_baru": 17,
-          "wr_baru": 0.7647,
-          "ex_baru": 1.2123,
-          "cakupan": 0.2447,
-          "skor": 71.057
+          "n_pilih": 150,
+          "wr_pilih": 0.7333,
+          "ex_pilih": 1.1157,
+          "n_baru": 16,
+          "wr_baru": 0.75,
+          "ex_baru": 1.1928,
+          "cakupan": 0.2388,
+          "skor": 70.0925
         }
       },
       {
@@ -93,14 +93,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 286,
-          "wr_pilih": 0.6783,
-          "ex_pilih": 0.7118,
-          "n_baru": 67,
-          "wr_baru": 0.7164,
-          "ex_baru": 0.6522,
-          "cakupan": 0.4058,
-          "skor": 69.7375
+          "n_pilih": 284,
+          "wr_pilih": 0.6725,
+          "ex_pilih": 0.6975,
+          "n_baru": 61,
+          "wr_baru": 0.7377,
+          "ex_baru": 0.6949,
+          "cakupan": 0.4019,
+          "skor": 70.0913
         }
       }
     ],
@@ -149,7 +149,7 @@
       }
     ]
   },
-  "riset_terakhir": "2026-12-12",
+  "riset_terakhir": "2026-12-19",
   "SWING_TP": {
     "MA_GC": 1.0,
     "HBO_VOL": 1.0,
