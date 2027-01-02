@@ -39,6 +39,13 @@
         "HBO_VOL": 1.0,
         "GZ_FIBO": 1.0
       }
+    },
+    {
+      "tanggal": "2027-01-02",
+      "kategori": "RISET",
+      "ke": [
+        "BPJS utama"
+      ]
     }
   ],
   "RULES": {
@@ -54,14 +61,14 @@
           "ihsg_r5>0"
         ],
         "stat": {
-          "n_pilih": 96,
-          "wr_pilih": 0.7292,
-          "ex_pilih": 0.5924,
-          "n_baru": 14,
+          "n_pilih": 97,
+          "wr_pilih": 0.732,
+          "ex_pilih": 0.5923,
+          "n_baru": 13,
           "wr_baru": 1.0,
-          "ex_baru": 1.7011,
+          "ex_baru": 1.7866,
           "cakupan": 0.1618,
-          "skor": 72.4856
+          "skor": 72.2796
         }
       },
       {
@@ -74,14 +81,14 @@
           "up3"
         ],
         "stat": {
-          "n_pilih": 146,
-          "wr_pilih": 0.7329,
-          "ex_pilih": 1.0975,
-          "n_baru": 16,
-          "wr_baru": 0.75,
-          "ex_baru": 1.1928,
-          "cakupan": 0.2339,
-          "skor": 70.0288
+          "n_pilih": 144,
+          "wr_pilih": 0.7361,
+          "ex_pilih": 1.1117,
+          "n_baru": 15,
+          "wr_baru": 0.7333,
+          "ex_baru": 1.233,
+          "cakupan": 0.23,
+          "skor": 69.6883
         }
       },
       {
@@ -94,13 +101,13 @@
         ],
         "stat": {
           "n_pilih": 280,
-          "wr_pilih": 0.6714,
-          "ex_pilih": 0.682,
-          "n_baru": 62,
-          "wr_baru": 0.7419,
-          "ex_baru": 0.6952,
-          "cakupan": 0.3996,
-          "skor": 70.1912
+          "wr_pilih": 0.6786,
+          "ex_pilih": 0.6922,
+          "n_baru": 58,
+          "wr_baru": 0.7241,
+          "ex_baru": 0.7267,
+          "cakupan": 0.3977,
+          "skor": 70.0103
         }
       }
     ],
@@ -128,6 +135,7 @@
       {
         "lapis": "utama",
         "syarat": [
+          "atr>5",
           "bb<0",
           "bukan_jumat",
           "ibs<0.2",
@@ -137,19 +145,19 @@
           "turun>6"
         ],
         "stat": {
-          "n_pilih": 336,
-          "wr_pilih": 0.6577,
-          "ex_pilih": 3.9878,
-          "n_baru": 68,
-          "wr_baru": 0.6765,
-          "ex_baru": 3.3575,
-          "cakupan": 0.1211,
-          "skor": 76.9692
+          "n_pilih": 297,
+          "wr_pilih": 0.6667,
+          "ex_pilih": 4.4398,
+          "n_baru": 62,
+          "wr_baru": 0.6774,
+          "ex_baru": 3.6554,
+          "cakupan": 0.1094,
+          "skor": 77.8001
         }
       }
     ]
   },
-  "riset_terakhir": "2026-12-26",
+  "riset_terakhir": "2027-01-02",
   "SWING_TP": {
     "MA_GC": 1.0,
     "HBO_VOL": 1.0,
